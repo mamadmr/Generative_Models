@@ -1,1 +1,5 @@
 # Generative_Models
+
+I created this repository to implement what I'm learning through reading [The Principles of Diffusion Models](https://arxiv.org/abs/2510.21890). I implement all the main models at the end of each chapter to make sure that I understand how they work and solidify my understanding of them. For this purpose, I won't use AI to generate any code and will only use AI to let me know the grammatical issues of the text I'm writing and to understand concepts if needed.
+
+For this purpose, I'm going to use [huggan/anime-faces](https://huggingface.co/datasets/huggan/anime-faces) as my training dataset. I'm using my own laptop for training which has an RTX 5060 with 8 GB of VRAM and an AMD Ryzen 9 8940HX and 16 GB of RAM. So, I will only train models within the limits of my computer's processing capabilities. 

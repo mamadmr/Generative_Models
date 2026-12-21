@@ -1,0 +1,43 @@
+# JupyterLab
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+cuda-venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Datasets
+data/
+datasets/
+
+# Model weights and checkpoints
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+
+# Training logs and outputs
+runs/
+logs/
+outputs/
+wandb/
+lightning_logs/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
